@@ -1,0 +1,25 @@
+{
+  "name": "day-trader-india",
+  "version": "1.0.0",
+  "displayName": "Day Trader India",
+  "description": "11 skills for day trading Nifty 50, Bank Nifty, and Gold (MCX) — scan, news, entry, exit, simulation, risk, budget, broker, alerts",
+  "author": "India Market Adaptation",
+  "license": "MIT",
+  "categories": ["trading", "finance", "indian-markets"],
+  "skills": [
+    "trader-scanner-in",
+    "trader-news-in",
+    "trader-analyst-in",
+    "trader-entry-in",
+    "trader-exit-in",
+    "trader-timemachine-in",
+    "trader-budget-in",
+    "trader-risk-in",
+    "trader-broker-in",
+    "trader-alerts-in",
+    "trader-gold-in"
+  ],
+  "repository": "https://github.com/yourusername/day-trader-india",
+  "homepage": "https://github.com/yourusername/day-trader-india",
+  "changelog": "https://github.com/yourusername/day-trader-india/blob/main/CHANGELOG.md"
+}

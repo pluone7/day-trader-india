@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.local
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test/coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Cache
+.cache/
+.trader_state/
+
+# Local state (never commit secrets)
+trader/state/broker_in.json
+trader/state/risk_passes.json
+trader/state/*.json
+!trader/state/fixtures/
+
+# Secrets (never commit)
+*secret*
+*key*
+*token*

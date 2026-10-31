@@ -1,0 +1,9 @@
+{
+  "name": "day-trader-india",
+  "version": "1.0.0",
+  "author": "India Market Adaptation",
+  "description": "Claude skills for day trading Indian markets: Nifty 50, Bank Nifty, and Gold (MCX). Uses free public data from NSE, Yahoo Finance, and MCX.",
+  "license": "MIT",
+  "keywords": ["claude-skills", "indian-markets", "nifty", "banknifty", "gold", "mcx", "paper-trading"],
+  "skillsDir": "."
+}

@@ -1,0 +1,63 @@
+{"symbol": "ADANIENT.NS", "name": "Adani Enterprises Ltd.", "segment": "NIFTY50", "isin": "INE423A01024", "industry": "Metals & Mining"}
+{"symbol": "ADANIPORTS.NS", "name": "Adani Ports and Special Economic Zone Ltd.", "segment": "NIFTY50", "isin": "INE742F01042", "industry": "Services"}
+{"symbol": "APOLLOHOSP.NS", "name": "Apollo Hospitals Enterprise Ltd.", "segment": "NIFTY50", "isin": "INE437A01024", "industry": "Healthcare"}
+{"symbol": "ASIANPAINT.NS", "name": "Asian Paints Ltd.", "segment": "NIFTY50", "isin": "INE021A01026", "industry": "Consumer Durables"}
+{"symbol": "AXISBANK.NS", "name": "Axis Bank Ltd.", "segment": "NIFTY50", "isin": "INE238A01034", "industry": "Financial Services"}
+{"symbol": "BSE.NS", "name": "BSE Ltd.", "segment": "NIFTY50", "isin": "INE118H01025", "industry": "Financial Services"}
+{"symbol": "BAJAJ-AUTO.NS", "name": "Bajaj Auto Ltd.", "segment": "NIFTY50", "isin": "INE917I01010", "industry": "Automobile and Auto Components"}
+{"symbol": "BAJFINANCE.NS", "name": "Bajaj Finance Ltd.", "segment": "NIFTY50", "isin": "INE296A01032", "industry": "Financial Services"}
+{"symbol": "BAJAJFINSV.NS", "name": "Bajaj Finserv Ltd.", "segment": "NIFTY50", "isin": "INE918I01026", "industry": "Financial Services"}
+{"symbol": "BEL.NS", "name": "Bharat Electronics Ltd.", "segment": "NIFTY50", "isin": "INE263A01024", "industry": "Capital Goods"}
+{"symbol": "BHARTIARTL.NS", "name": "Bharti Airtel Ltd.", "segment": "NIFTY50", "isin": "INE397D01024", "industry": "Telecommunication"}
+{"symbol": "CIPLA.NS", "name": "Cipla Ltd.", "segment": "NIFTY50", "isin": "INE059A01026", "industry": "Healthcare"}
+{"symbol": "COALINDIA.NS", "name": "Coal India Ltd.", "segment": "NIFTY50", "isin": "INE522F01014", "industry": "Oil Gas & Consumable Fuels"}
+{"symbol": "DRREDDY.NS", "name": "Dr. Reddy's Laboratories Ltd.", "segment": "NIFTY50", "isin": "INE089A01031", "industry": "Healthcare"}
+{"symbol": "EICHERMOT.NS", "name": "Eicher Motors Ltd.", "segment": "NIFTY50", "isin": "INE066A01021", "industry": "Automobile and Auto Components"}
+{"symbol": "ETERNAL.NS", "name": "Eternal Ltd.", "segment": "NIFTY50", "isin": "INE758T01015", "industry": "Consumer Services"}
+{"symbol": "GRASIM.NS", "name": "Grasim Industries Ltd.", "segment": "NIFTY50", "isin": "INE047A01021", "industry": "Construction Materials"}
+{"symbol": "HCLTECH.NS", "name": "HCL Technologies Ltd.", "segment": "NIFTY50", "isin": "INE860A01027", "industry": "Information Technology"}
+{"symbol": "HDFCBANK.NS", "name": "HDFC Bank Ltd.", "segment": "NIFTY50", "isin": "INE040A01034", "industry": "Financial Services"}
+{"symbol": "HDFCLIFE.NS", "name": "HDFC Life Insurance Company Ltd.", "segment": "NIFTY50", "isin": "INE795G01014", "industry": "Financial Services"}
+{"symbol": "HINDALCO.NS", "name": "Hindalco Industries Ltd.", "segment": "NIFTY50", "isin": "INE038A01020", "industry": "Metals & Mining"}
+{"symbol": "HINDUNILVR.NS", "name": "Hindustan Unilever Ltd.", "segment": "NIFTY50", "isin": "INE030A01027", "industry": "Fast Moving Consumer Goods"}
+{"symbol": "ICICIBANK.NS", "name": "ICICI Bank Ltd.", "segment": "NIFTY50", "isin": "INE090A01021", "industry": "Financial Services"}
+{"symbol": "ITC.NS", "name": "ITC Ltd.", "segment": "NIFTY50", "isin": "INE154A01025", "industry": "Fast Moving Consumer Goods"}
+{"symbol": "INFY.NS", "name": "Infosys Ltd.", "segment": "NIFTY50", "isin": "INE009A01021", "industry": "Information Technology"}
+{"symbol": "INDIGO.NS", "name": "InterGlobe Aviation Ltd.", "segment": "NIFTY50", "isin": "INE646L01027", "industry": "Services"}
+{"symbol": "JSWSTEEL.NS", "name": "JSW Steel Ltd.", "segment": "NIFTY50", "isin": "INE019A01038", "industry": "Metals & Mining"}
+{"symbol": "JIOFIN.NS", "name": "Jio Financial Services Ltd.", "segment": "NIFTY50", "isin": "INE758E01017", "industry": "Financial Services"}
+{"symbol": "KOTAKBANK.NS", "name": "Kotak Mahindra Bank Ltd.", "segment": "NIFTY50", "isin": "INE237A01036", "industry": "Financial Services"}
+{"symbol": "LT.NS", "name": "Larsen & Toubro Ltd.", "segment": "NIFTY50", "isin": "INE018A01030", "industry": "Construction"}
+{"symbol": "M&M.NS", "name": "Mahindra & Mahindra Ltd.", "segment": "NIFTY50", "isin": "INE101A01026", "industry": "Automobile and Auto Components"}
+{"symbol": "MARUTI.NS", "name": "Maruti Suzuki India Ltd.", "segment": "NIFTY50", "isin": "INE585B01010", "industry": "Automobile and Auto Components"}
+{"symbol": "MAXHEALTH.NS", "name": "Max Healthcare Institute Ltd.", "segment": "NIFTY50", "isin": "INE027H01010", "industry": "Healthcare"}
+{"symbol": "NTPC.NS", "name": "NTPC Ltd.", "segment": "NIFTY50", "isin": "INE733E01010", "industry": "Power"}
+{"symbol": "NESTLEIND.NS", "name": "Nestle India Ltd.", "segment": "NIFTY50", "isin": "INE239A01024", "industry": "Fast Moving Consumer Goods"}
+{"symbol": "ONGC.NS", "name": "Oil & Natural Gas Corporation Ltd.", "segment": "NIFTY50", "isin": "INE213A01029", "industry": "Oil Gas & Consumable Fuels"}
+{"symbol": "POWERGRID.NS", "name": "Power Grid Corporation of India Ltd.", "segment": "NIFTY50", "isin": "INE752E01010", "industry": "Power"}
+{"symbol": "RELIANCE.NS", "name": "Reliance Industries Ltd.", "segment": "NIFTY50", "isin": "INE002A01018", "industry": "Oil Gas & Consumable Fuels"}
+{"symbol": "SBILIFE.NS", "name": "SBI Life Insurance Company Ltd.", "segment": "NIFTY50", "isin": "INE123W01016", "industry": "Financial Services"}
+{"symbol": "SHRIRAMFIN.NS", "name": "Shriram Finance Ltd.", "segment": "NIFTY50", "isin": "INE721A01047", "industry": "Financial Services"}
+{"symbol": "SBIN.NS", "name": "State Bank of India", "segment": "NIFTY50", "isin": "INE062A01020", "industry": "Financial Services"}
+{"symbol": "SUNPHARMA.NS", "name": "Sun Pharmaceutical Industries Ltd.", "segment": "NIFTY50", "isin": "INE044A01036", "industry": "Healthcare"}
+{"symbol": "TCS.NS", "name": "Tata Consultancy Services Ltd.", "segment": "NIFTY50", "isin": "INE467B01029", "industry": "Information Technology"}
+{"symbol": "TATACONSUM.NS", "name": "Tata Consumer Products Ltd.", "segment": "NIFTY50", "isin": "INE192A01025", "industry": "Fast Moving Consumer Goods"}
+{"symbol": "TMPV.NS", "name": "Tata Motors Passenger Vehicles Ltd.", "segment": "NIFTY50", "isin": "INE155A01022", "industry": "Automobile and Auto Components"}
+{"symbol": "TATASTEEL.NS", "name": "Tata Steel Ltd.", "segment": "NIFTY50", "isin": "INE081A01020", "industry": "Metals & Mining"}
+{"symbol": "TECHM.NS", "name": "Tech Mahindra Ltd.", "segment": "NIFTY50", "isin": "INE669C01036", "industry": "Information Technology"}
+{"symbol": "TITAN.NS", "name": "Titan Company Ltd.", "segment": "NIFTY50", "isin": "INE280A01028", "industry": "Consumer Durables"}
+{"symbol": "TRENT.NS", "name": "Trent Ltd.", "segment": "NIFTY50", "isin": "INE849A01020", "industry": "Consumer Services"}
+{"symbol": "ULTRACEMCO.NS", "name": "UltraTech Cement Ltd.", "segment": "NIFTY50", "isin": "INE481G01011", "industry": "Construction Materials"}
+{"symbol": "AUBANK.NS", "name": "AU Small Finance Bank Ltd.", "segment": "BANKNIFTY", "isin": "INE949L01017", "industry": "Financial Services"}
+{"symbol": "BANKBARODA.NS", "name": "Bank of Baroda", "segment": "BANKNIFTY", "isin": "INE028A01039", "industry": "Financial Services"}
+{"symbol": "CANBK.NS", "name": "Canara Bank", "segment": "BANKNIFTY", "isin": "INE476A01022", "industry": "Financial Services"}
+{"symbol": "FEDERALBNK.NS", "name": "Federal Bank Ltd.", "segment": "BANKNIFTY", "isin": "INE171A01029", "industry": "Financial Services"}
+{"symbol": "IDFCFIRSTB.NS", "name": "IDFC First Bank Ltd.", "segment": "BANKNIFTY", "isin": "INE092T01019", "industry": "Financial Services"}
+{"symbol": "INDUSINDBK.NS", "name": "IndusInd Bank Ltd.", "segment": "BANKNIFTY", "isin": "INE095A01012", "industry": "Financial Services"}
+{"symbol": "PNB.NS", "name": "Punjab National Bank", "segment": "BANKNIFTY", "isin": "INE160A01022", "industry": "Financial Services"}
+{"symbol": "UNIONBANK.NS", "name": "Union Bank of India", "segment": "BANKNIFTY", "isin": "INE692A01016", "industry": "Financial Services"}
+{"symbol": "YESBANK.NS", "name": "Yes Bank Ltd.", "segment": "BANKNIFTY", "isin": "INE528G01035", "industry": "Financial Services"}
+{"symbol": "^NSEI", "name": "Nifty 50", "segment": "INDEX", "isin": "", "industry": "Index"}
+{"symbol": "^NSEBANK", "name": "Bank Nifty", "segment": "INDEX", "isin": "", "industry": "Index"}
+{"symbol": "GOLDBEES.NS", "name": "Nippon India Gold ETF", "segment": "GOLD", "isin": "", "industry": "Commodity"}
+{"symbol": "GOLDM.NS", "name": "MCX Gold Mini (Yahoo proxy)", "segment": "GOLD", "isin": "", "industry": "Commodity"}
